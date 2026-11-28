@@ -686,6 +686,15 @@
       "docs_url": "https://docs.mistral.ai/getting-started/quickstarts/developer/first-api-request",
       "pricing_or_limits_url": "https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key",
       "checked_on": "2026-10-16"
+    },
+    {
+      "name": "Melega Space Public Read API",
+      "category": "Developer Tools",
+      "description": "Public beta endpoint catalogue and component status for a Web3 research platform. Reasonable non-commercial polling with attribution.",
+      "authentication": "No",
+      "docs_url": "https://melega.space/developers",
+      "pricing_or_limits_url": "https://melega.space/enterprise",
+      "checked_on": "2026-11-29"
     }
   ]
 }
