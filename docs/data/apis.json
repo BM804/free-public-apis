@@ -454,6 +454,15 @@
       "checked_on": "2026-10-16"
     },
     {
+      "name": "QuelLLM Local Model Catalog",
+      "category": "Open Data",
+      "description": "JSON catalog of open-weight language models and GPU specifications for planning local deployments, with memory estimates by quantization",
+      "authentication": "No",
+      "docs_url": "https://quelllm.fr/api/",
+      "pricing_or_limits_url": "https://quelllm.fr/api/",
+      "checked_on": "2026-12-01"
+    },
+    {
       "name": "Internet Archive",
       "category": "Culture",
       "description": "Search and access archive metadata and media",
