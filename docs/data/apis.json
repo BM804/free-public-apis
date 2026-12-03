@@ -625,6 +625,15 @@
       "checked_on": "2026-10-16"
     },
     {
+      "name": "Giky Model Catalog",
+      "category": "AI & LLM",
+      "description": "Read-only JSON catalog of image and video model availability, supported inputs and published USD prices",
+      "authentication": "No",
+      "docs_url": "https://gikyapi.com/docs/#section-3",
+      "pricing_or_limits_url": "https://gikyapi.com/pricing/",
+      "checked_on": "2026-12-03"
+    },
+    {
       "name": "Google Gemini API",
       "category": "AI & LLM",
       "description": "Selected models have a free tier with model-specific quotas; review free-tier data handling before use",
