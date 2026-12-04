@@ -391,6 +391,15 @@
       "checked_on": "2026-10-16"
     },
     {
+      "name": "GimmeProxy",
+      "category": "Networking",
+      "description": "Returns one recently checked public proxy with country and protocol filters. The keyless limit is 50 requests per IP per day.",
+      "authentication": "Optional",
+      "docs_url": "https://gimmeproxy.com/docs",
+      "pricing_or_limits_url": "https://gimmeproxy.com/pricing",
+      "checked_on": "2026-12-04"
+    },
+    {
       "name": "ipify",
       "category": "Networking",
       "description": "Return the caller’s public IP address",
