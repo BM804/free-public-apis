@@ -693,8 +693,8 @@
       "description": "Public beta endpoint catalogue and component status for a Web3 research platform. Reasonable non-commercial polling with attribution.",
       "authentication": "No",
       "docs_url": "https://melega.space/developers",
-      "pricing_or_limits_url": "https://melega.space/enterprise",
-      "checked_on": "2026-11-29"
+      "pricing_or_limits_url": "https://melega.space/api/public/platform/catalogue",
+      "checked_on": "2026-12-10"
     }
   ]
 }
