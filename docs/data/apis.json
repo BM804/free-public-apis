@@ -238,6 +238,15 @@
       "checked_on": "2026-10-16"
     },
     {
+      "name": "NeoMundi Evidence Verification",
+      "category": "Developer Tools",
+      "description": "Verify the signature and payload hash of an issued AI measurement record without an account or API key",
+      "authentication": "No",
+      "docs_url": "https://github.com/neomundi-io/neomundi-evidence-gateway#check-it-yourself",
+      "pricing_or_limits_url": "https://github.com/neomundi-io/neomundi-evidence-gateway#check-it-yourself",
+      "checked_on": "2026-12-16"
+    },
+    {
       "name": "Stack Exchange API",
       "category": "Developer Tools",
       "description": "Questions, answers, users and sites; quota and backoff rules apply",
