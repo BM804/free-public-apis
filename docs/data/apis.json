@@ -310,6 +310,15 @@
       "checked_on": "2026-10-16"
     },
     {
+      "name": "TypeMatchup",
+      "category": "Games",
+      "description": "Search Pokémon by name or filter species by type to find team candidates",
+      "authentication": "No",
+      "docs_url": "https://www.typematchup.org/openapi.json",
+      "pricing_or_limits_url": "https://www.typematchup.org/openapi.json",
+      "checked_on": "2026-12-17"
+    },
+    {
       "name": "JokeAPI",
       "category": "Entertainment",
       "description": "Configurable jokes in JSON",
