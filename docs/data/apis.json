@@ -409,6 +409,15 @@
       "checked_on": "2026-10-16"
     },
     {
+      "name": "B2B Influencers",
+      "category": "Media",
+      "description": "Search podcasts, newsletters and creators. Cite with a link back. Bulk resale is prohibited. No published daily quota.",
+      "authentication": "No",
+      "docs_url": "https://b2binfluencer.marketing/for-agents/",
+      "pricing_or_limits_url": "https://b2binfluencer.marketing/terms/",
+      "checked_on": "2026-12-21"
+    },
+    {
       "name": "Pexels",
       "category": "Media",
       "description": "Stock photo and video search; free API key with rate limits",
