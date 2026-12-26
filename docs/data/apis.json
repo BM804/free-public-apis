@@ -616,6 +616,15 @@
       "checked_on": "2026-10-16"
     },
     {
+      "name": "DeedArc",
+      "category": "Finance",
+      "description": "Free guest endpoints for UK bridging quotes, contact details, and repayment scenarios. Saved-case access requires authentication.",
+      "authentication": "No",
+      "docs_url": "https://deedarc.com/rest-api/",
+      "pricing_or_limits_url": "https://deedarc.com/rest-api/",
+      "checked_on": "2026-12-26"
+    },
+    {
       "name": "Open-Meteo Forecast",
       "category": "Weather",
       "description": "Hourly and daily forecast with coordinates",
